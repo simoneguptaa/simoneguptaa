@@ -2,7 +2,7 @@
 
 ### Digital product selling website
 - https://github.com/simoneguptaa/website
-- Tech Stack: React.js, TypeScript, Express.js/Node.js, MongoDB
+- Tech Stack: React.js, TypeScript, Express.js/Node.js, MongoDB, Docker
 
 ### A DAPP (Decentralised Application) to automate election voting processes for an organisation
 - https://github.com/simoneguptaa/dapp-2
